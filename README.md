@@ -1,2 +1,3 @@
 # Practice-FastAPI
-Practice-FastApi-For-Python-Backend
+Практика по эндпоинтам GET и POST для создания книги 
+
